@@ -15,6 +15,8 @@ set noundofile
 set nomodeline
 set modelines=0
 
+set shortmess+=I
+
 g:mapleader = '\'
 g:maplocalleader = '_'
 
