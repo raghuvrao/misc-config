@@ -20,8 +20,6 @@ set shortmess+=I
 g:mapleader = '\'
 g:maplocalleader = '_'
 
-set backspace=indent,eol,start
-
 &softtabstop = &tabstop
 
 set nowrap
@@ -40,8 +38,6 @@ set wildmode=longest,list
 
 # Show line and column numbers even when statusline is disabled.
 set ruler
-
-set showcmd
 
 set foldmethod=indent
 set foldlevelstart=99
@@ -148,7 +144,7 @@ augroup jump_to_last_exit_position
     autocmd BufReadPost * call s:JumpToLastExitPosition()
 augroup END
 
-def PutCurrentTimestamp(unixt = 0)
+def PutCurrentTimestamp(unixt: bool = false)
     put =strftime(unixt ? '%s' : '%F %a %T %Z(UTC%z)')
 enddef
 command! -nargs=? PutCurrentTimestamp call <SID>PutCurrentTimestamp(<args>)
