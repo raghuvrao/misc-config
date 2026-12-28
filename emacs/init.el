@@ -648,11 +648,8 @@ Activate the mark using `activate-mark'."
  '(backward-delete-char-untabify-method nil)
  '(column-number-mode t)
  '(confirm-kill-emacs 'y-or-n-p)
- '(cursor-in-non-selected-windows nil)
- '(cursor-type '(bar . 2))
  '(fill-column 80)
  '(font-use-system-font t)
- '(frame-background-mode 'light)
  '(frame-resize-pixelwise t)
  '(help-window-select t)
  '(horizontal-scroll-bar-mode nil)
@@ -665,7 +662,6 @@ Activate the mark using `activate-mark'."
  '(ispell-dictionary nil)
  '(js-indent-level 2)
  '(line-move-visual nil)
- '(line-spacing 0.2)
  '(make-backup-files nil)
  '(mouse-wheel-progressive-speed nil)
  '(mouse-wheel-scroll-amount '(1 ((shift) . 5) ((control))))
@@ -677,7 +673,7 @@ Activate the mark using `activate-mark'."
      ("melpa" . "https://melpa.org/packages/")))
  '(package-enable-at-startup nil)
  '(package-selected-packages
-   '(gnu-elpa-keyring-update lyrics markdown-mode expand-region yaml-mode))
+   '(expand-region gnu-elpa-keyring-update lyrics markdown-mode yaml-mode))
  '(ring-bell-function 'ignore)
  '(save-place-mode t)
  '(scroll-bar-mode nil)
@@ -692,7 +688,7 @@ Activate the mark using `activate-mark'."
  ;; If you edit it by hand, you could mess it up, so be careful.
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
- '(default ((((type x pgtk)) (:family "IBM Plex Sans")))))
+ '(default ((t (:height 130)))))
 
 (require 'server)
 ;; To check if *this* Emacs process started a server, use:
