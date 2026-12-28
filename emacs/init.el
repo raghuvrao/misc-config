@@ -646,6 +646,7 @@ Activate the mark using `activate-mark'."
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(backward-delete-char-untabify-method nil)
+ '(blink-cursor-mode nil)
  '(column-number-mode t)
  '(confirm-kill-emacs 'y-or-n-p)
  '(fill-column 80)
